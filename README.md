@@ -31,7 +31,7 @@ Planned capabilities:
 
 The application is intended to follow Qt's model/view approach, separating the reservation and room data model from its presentation and editing controls. The data model is expected to represent related entities such as rooms, reservations, modules, cohorts, equipment, and participants.
 
-The codebase is still an early Qt Widgets scaffold centered on `MainWindow`. It contains empty model class declarations matching the domain entities in the class diagram; their attributes, relationships, and reservation workflows are not implemented yet. The `view` and `controller` folders are currently placeholders.
+The codebase is still an early Qt Widgets scaffold centered on `MainWindow`. It contains empty model class declarations matching the domain entities in the class diagram and placeholder files for reservation/room views and controllers; their behavior is not implemented yet.
 
 ## Requirements
 
@@ -86,13 +86,12 @@ cmake --build build
 .
 ├── docs/                 # LAOA project brief and project proposal
 ├── CMakeLists.txt        # Build configuration
-├── main.cpp             # Application entry point
-├── mainwindow.h/.cpp    # Main window scaffold
-├── mainwindow.ui        # Qt Designer UI
 ├── src/
-│   ├── controller/       # Controller placeholders
-│   ├── model/            # Domain model class declarations
-│   └── view/              # View placeholders
+│   ├── main/
+│   │   └── main.cpp
+│   ├── controller/       # Reservation and room controller placeholders
+│   ├── model/             # Domain model class declarations
+│   └── view/              # Main window and reservation/room view placeholders
 └── README.md
 ```
 

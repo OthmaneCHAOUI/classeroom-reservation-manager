@@ -18,15 +18,23 @@ set(PROJECT_SOURCES
         src/view/mainwindow.h
         src/view/mainwindow.ui
         src/model/floor.h
+        src/model/floor.cpp
         src/model/room.h
+        src/model/room.cpp
         src/model/equipment.h
+        src/model/equipment.cpp
         src/model/recurrence.h
+        src/model/recurrence.cpp
         src/model/reservation.h
+        src/model/reservation.cpp
         src/model/cohort.h
+        src/model/cohort.cpp
         src/model/student.h
-        src/model/participant.h
+        src/model/student.cpp
         src/model/subject.h
+        src/model/subject.cpp
         src/model/instructor.h
+        src/model/instructor.cpp
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
