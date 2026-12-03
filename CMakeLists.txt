@@ -13,10 +13,10 @@ find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Widgets)
 find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
 
 set(PROJECT_SOURCES
-        main.cpp
-        mainwindow.cpp
-        mainwindow.h
-        mainwindow.ui
+        src/main/main.cpp
+        src/view/mainwindow.cpp
+        src/view/mainwindow.h
+        src/view/mainwindow.ui
         src/model/floor.h
         src/model/room.h
         src/model/equipment.h
@@ -52,6 +52,7 @@ else()
     endif()
 endif()
 
+target_include_directories(classeroom-reservation-manager PRIVATE src/view)
 target_link_libraries(classeroom-reservation-manager PRIVATE Qt${QT_VERSION_MAJOR}::Widgets)
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
